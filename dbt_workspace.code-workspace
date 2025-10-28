@@ -1,0 +1,51 @@
+{
+    "folders": [
+        {
+            "name": "dbt_folder (root)",
+            "path": "./dbt_folder"
+        },
+        {
+            "name": "dbtcore",
+            "path": "./dbtcore"
+        },
+        {
+            "name": "dbt",
+            "path": "./dbt"
+        },
+        {
+            "name": "dbtus",
+            "path": "./dbtus"
+        },
+        {
+            "name": "looker_uk",
+            "path": "./looker_uk"
+        },
+        {
+            "name": "looker_us",
+            "path": "./looker_us"
+        },
+        {
+            "name": "ad_hoc_analysis",
+            "path": "./ad_hoc_analysis"
+        }
+    ],
+    "settings": {
+        "git.detectSubmodules": false,
+        "git.autoRepositoryDetection": true,
+        "git.scanRepositories": [
+            "./dbtcore",
+            "./dbt", 
+            "./dbtus",
+            "./looker_uk",
+            "./looker_us"
+        ],
+        "scm.repositories.visible": 10,
+        "scm.repositories.sortOrder": "name",
+        "scm.defaultViewMode": "tree",
+        "scm.repositories.maximumDiscoveryDepth": 2,
+        "files.exclude": {
+            "**/node_modules": true,
+            "**/.git": false
+        }
+    }
+}
